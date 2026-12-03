@@ -1,0 +1,3 @@
+booking_id,patient_name,phone,doctor_name,day,time
+B001,Muaz,0300-1234567,Dr. Ayesha Khan,Monday,10:00 AM
+B002,Ali,0311-9876543,Dr. Bilal Ahmed,Tuesday,02:00 PM
