@@ -2,5 +2,5 @@ slot_id,doctor_name,specialty,day,time,status
 S1,Dr. Ayesha Khan,General Physician,Monday,10:00 AM,booked
 S2,Dr. Ayesha Khan,General Physician,Monday,11:00 AM,booked
 S3,Dr. Bilal Ahmed,Cardiologist,Tuesday,02:00 PM,booked
-S4,Dr. Sara Tariq,Dermatologist,Wednesday,04:00 PM,available
+S4,Dr. Sara Tariq,Dermatologist,Wednesday,04:00 PM,booked
 S5,Dr. Bilal Ahmed,Cardiologist,Thursday,03:00 PM,booked
